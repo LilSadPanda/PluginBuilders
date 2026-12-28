@@ -46,7 +46,7 @@ Below are examples of plugins currently built by this repository.
 - **License:** [MIT](https://opensource.org/licenses/MIT)  
 - **Notes:**  
   Maven-based storage expansion utilities maintained by HSGamer.  
-  Requires Java 21+ to compile because of the CoinsEngine dependency.  
+  Requires Java 25+ to compile because of the ExcellentEconomy dependency.  
   Always review the upstream repository for the latest license terms.
 
 ### 🎮 GamesInTheBox  

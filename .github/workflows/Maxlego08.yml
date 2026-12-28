@@ -14,6 +14,7 @@ jobs:
     with:
       repository: 'Maxlego08/zSpawner'
       name: 'zSpawner'
+      target: 'Core/target/zSpawner-*.jar'
       java: '21'
 
   zDrawer:

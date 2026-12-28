@@ -16,6 +16,8 @@ jobs:
       target: 'target/*.jar'
       name: 'CustomFishing'
       java: '21'
+      # The build reads git's user.name and fails without one
+      commands: 'git config user.name PluginBuilders'
       readonly: true
   CustomCrops:
     uses: ./.github/workflows/gradle-build.yml
@@ -24,6 +26,8 @@ jobs:
       target: 'target/*.jar'
       name: 'CustomCrops'
       java: '21'
+      # The build reads git's user.name and fails without one
+      commands: 'git config user.name PluginBuilders'
       readonly: true
   CustomNameplates:
     uses: ./.github/workflows/gradle-build.yml
@@ -32,4 +36,6 @@ jobs:
       target: 'target/*.jar'
       name: 'CustomNameplates'
       java: '21'
+      # The build reads git's user.name and fails without one
+      commands: 'git config user.name PluginBuilders'
       readonly: true

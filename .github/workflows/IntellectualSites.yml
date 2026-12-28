@@ -15,4 +15,5 @@ jobs:
     with:
       repository: 'IntellectualSites/PlotSquared'
       name: 'PlotSquared'
+      target: 'Bukkit/build/libs/*.jar'
       java: '17'

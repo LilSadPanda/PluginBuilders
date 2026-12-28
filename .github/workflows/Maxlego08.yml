@@ -29,6 +29,7 @@ jobs:
     with:
       repository: 'Maxlego08/zQuests'
       name: 'zQuests'
+      target: 'target/*.jar'
       java: '21'
 
   zShop:
@@ -36,6 +37,7 @@ jobs:
     with:
       repository: 'GroupeZ-dev/zShop'
       name: 'zShop'
+      target: 'target/*.jar'
       java: '21'
 
   zKoth:
@@ -43,6 +45,7 @@ jobs:
     with:
       repository: 'GroupeZ-dev/zKoth'
       name: 'zKoth'
+      target: 'target/*.jar'
       java: '21'
 
   zAntiAutoClick:
@@ -50,4 +53,5 @@ jobs:
     with:
       repository: 'GroupeZ-dev/zAntiAutoClick'
       name: 'zAntiAutoClick'
+      target: 'target/*.jar'
       java: '21'

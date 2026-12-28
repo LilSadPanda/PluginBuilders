@@ -153,4 +153,35 @@ jobs:
       name: "EcoMenus"
       java: 21
       readonly: true
-
+  EcoMinions:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: "Auxilor/EcoMinions"
+      target: "bin/*"
+      name: "EcoMinions"
+      java: 21
+      readonly: true
+  EcoBattlepass:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: "Auxilor/EcoBattlepass"
+      target: "bin/*"
+      name: "EcoBattlepass"
+      java: 21
+      readonly: true
+  EcoCrafting:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: "Auxilor/EcoCrafting"
+      target: "bin/*"
+      name: "EcoCrafting"
+      java: 21
+      readonly: true
+  EcoCollections:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: "Auxilor/EcoCollections"
+      target: "bin/*"
+      name: "EcoCollections"
+      java: 21
+      readonly: true

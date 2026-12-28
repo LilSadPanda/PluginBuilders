@@ -1,0 +1,35 @@
+name: Xiao-MoMi
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - '.github/workflows/Xiao-MoMi.yml'
+  schedule:
+    - cron: '20 */6 * * *'
+jobs:
+  CustomFishing:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: 'Xiao-MoMi/Custom-Fishing'
+      target: 'target/*.jar'
+      name: 'CustomFishing'
+      java: '21'
+      readonly: true
+  CustomCrops:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: 'Xiao-MoMi/Custom-Crops'
+      target: 'target/*.jar'
+      name: 'CustomCrops'
+      java: '21'
+      readonly: true
+  CustomNameplates:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: 'Xiao-MoMi/Custom-Nameplates'
+      target: 'target/*.jar'
+      name: 'CustomNameplates'
+      java: '21'
+      readonly: true

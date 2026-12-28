@@ -1,0 +1,35 @@
+name: WiIIiam278
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - '.github/workflows/WiIIiam278.yml'
+  schedule:
+    - cron: '45 */6 * * *'
+jobs:
+  HuskSync:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: 'WiIIiam278/HuskSync'
+      target: 'target/*.jar'
+      name: 'HuskSync'
+      java: '25'
+      readonly: true
+  HuskTowns:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: 'WiIIiam278/HuskTowns'
+      target: 'target/*.jar'
+      name: 'HuskTowns'
+      java: '21'
+      readonly: true
+  HuskClaims:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: 'WiIIiam278/HuskClaims'
+      target: 'target/*.jar'
+      name: 'HuskClaims'
+      java: '21'
+      readonly: true

@@ -8,7 +8,8 @@ on:
       - '.github/workflows/WiIIiam278.yml'
   schedule:
     - cron: '45 */6 * * *'
-# These projects also build Fabric mods and API jars; only the server plugins are kept
+# HuskSync and HuskClaims also have Fabric mods. Only the Bukkit/Paper projects are built, and
+# --configure-on-demand stops Gradle from preparing Minecraft for the Fabric ones, which is slow
 jobs:
   HuskSync:
     uses: ./.github/workflows/gradle-build.yml
@@ -17,6 +18,7 @@ jobs:
       target: 'target/HuskSync-Bukkit-*.jar'
       name: 'HuskSync'
       java: '25'
+      tasks: '-p bukkit build --configure-on-demand'
       readonly: true
   HuskTowns:
     uses: ./.github/workflows/gradle-build.yml
@@ -33,4 +35,5 @@ jobs:
       target: 'target/HuskClaims-{Bukkit,Paper}-*.jar'
       name: 'HuskClaims'
       java: '21'
+      tasks: ':bukkit:build :paper:build --configure-on-demand'
       readonly: true

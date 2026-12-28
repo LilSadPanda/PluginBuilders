@@ -8,12 +8,13 @@ on:
       - '.github/workflows/WiIIiam278.yml'
   schedule:
     - cron: '45 */6 * * *'
+# These projects also build Fabric mods and API jars; only the server plugins are kept
 jobs:
   HuskSync:
     uses: ./.github/workflows/gradle-build.yml
     with:
       repository: 'WiIIiam278/HuskSync'
-      target: 'target/*.jar'
+      target: 'target/HuskSync-Bukkit-*.jar'
       name: 'HuskSync'
       java: '25'
       readonly: true
@@ -21,7 +22,7 @@ jobs:
     uses: ./.github/workflows/gradle-build.yml
     with:
       repository: 'WiIIiam278/HuskTowns'
-      target: 'target/*.jar'
+      target: 'target/HuskTowns-{Bukkit,Paper}-*.jar'
       name: 'HuskTowns'
       java: '21'
       readonly: true
@@ -29,7 +30,7 @@ jobs:
     uses: ./.github/workflows/gradle-build.yml
     with:
       repository: 'WiIIiam278/HuskClaims'
-      target: 'target/*.jar'
+      target: 'target/HuskClaims-{Bukkit,Paper}-*.jar'
       name: 'HuskClaims'
       java: '21'
       readonly: true

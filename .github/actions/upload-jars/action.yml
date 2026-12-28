@@ -20,7 +20,7 @@ runs:
       run: |
         set -euo pipefail
         shopt -s nullglob
-        max=12
+        max=20
         mkdir -p "$BUNDLE/extras"
         count=0
         for file in "$BUNDLE"/*; do
@@ -142,5 +142,69 @@ runs:
       uses: actions/upload-artifact@v7
       with:
         path: ${{ steps.sort.outputs.jar12 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 13
+      if: steps.sort.outputs.jar13 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar13 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 14
+      if: steps.sort.outputs.jar14 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar14 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 15
+      if: steps.sort.outputs.jar15 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar15 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 16
+      if: steps.sort.outputs.jar16 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar16 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 17
+      if: steps.sort.outputs.jar17 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar17 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 18
+      if: steps.sort.outputs.jar18 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar18 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 19
+      if: steps.sort.outputs.jar19 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar19 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 20
+      if: steps.sort.outputs.jar20 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar20 }}
         archive: false
         if-no-files-found: error

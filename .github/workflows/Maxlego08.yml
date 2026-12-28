@@ -1,6 +1,7 @@
 name: Maxlego08
 
 on:
+  workflow_dispatch:
   push:
     branches: [ main ]
     paths:

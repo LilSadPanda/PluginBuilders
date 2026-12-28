@@ -122,7 +122,7 @@ jobs:
           fi
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: LilSadPanda/PluginBuilders/.github/actions/upload-jars@main
         with:
           name: ${{ inputs.name }}
           path: ${{ env.ARTIFACT_DIR }}

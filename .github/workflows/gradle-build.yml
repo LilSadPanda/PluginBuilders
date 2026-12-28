@@ -88,6 +88,8 @@ jobs:
         working-directory: ${{ inputs.dir }}
         run: |
           set -euo pipefail
+          # Some projects commit gradlew without the executable bit
+          chmod +x ./gradlew
           ./gradlew ${{ inputs.tasks }}
 
       - name: Prepare artifact bundle
@@ -159,7 +161,7 @@ jobs:
           fi
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: LilSadPanda/PluginBuilders/.github/actions/upload-jars@main
         with:
           name: ${{ inputs.name }}
           path: ${{ env.ARTIFACT_DIR }}

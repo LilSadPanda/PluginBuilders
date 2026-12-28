@@ -1,0 +1,146 @@
+name: Upload jars
+description: Upload every plugin jar as its own unzipped artifact, plus one zip with the license files.
+
+inputs:
+  path:
+    description: Folder holding the build outputs and license files
+    required: true
+  name:
+    description: Plugin name, used for the license zip
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Sort files
+      id: sort
+      shell: bash
+      env:
+        BUNDLE: ${{ inputs.path }}
+      run: |
+        set -euo pipefail
+        shopt -s nullglob
+        max=12
+        mkdir -p "$BUNDLE/extras"
+        count=0
+        for file in "$BUNDLE"/*; do
+          name="$(basename "$file")"
+          [ "$name" = extras ] && continue
+          case "$name" in
+            original-*|*-sources.jar|*-javadoc.jar) ;;
+            *.jar)
+              # upload-artifact only takes one file per unzipped upload,
+              # so each jar gets its own upload step below.
+              if [ "$count" -lt "$max" ]; then
+                count=$((count + 1))
+                echo "jar$count=$file" >> "$GITHUB_OUTPUT"
+                continue
+              fi
+              echo "::warning::More than $max jars were built; $name is in the zip instead."
+              ;;
+          esac
+          mv "$file" "$BUNDLE/extras/"
+        done
+        echo "Uploading $count jar(s) directly"
+
+    - name: Upload license files
+      uses: actions/upload-artifact@v7
+      with:
+        name: ${{ inputs.name }}-license
+        path: ${{ inputs.path }}/extras
+
+    - name: Upload jar 1
+      if: steps.sort.outputs.jar1 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar1 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 2
+      if: steps.sort.outputs.jar2 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar2 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 3
+      if: steps.sort.outputs.jar3 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar3 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 4
+      if: steps.sort.outputs.jar4 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar4 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 5
+      if: steps.sort.outputs.jar5 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar5 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 6
+      if: steps.sort.outputs.jar6 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar6 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 7
+      if: steps.sort.outputs.jar7 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar7 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 8
+      if: steps.sort.outputs.jar8 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar8 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 9
+      if: steps.sort.outputs.jar9 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar9 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 10
+      if: steps.sort.outputs.jar10 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar10 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 11
+      if: steps.sort.outputs.jar11 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar11 }}
+        archive: false
+        if-no-files-found: error
+
+    - name: Upload jar 12
+      if: steps.sort.outputs.jar12 != ''
+      uses: actions/upload-artifact@v7
+      with:
+        path: ${{ steps.sort.outputs.jar12 }}
+        archive: false
+        if-no-files-found: error

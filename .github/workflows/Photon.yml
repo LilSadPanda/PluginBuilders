@@ -15,4 +15,4 @@ jobs:
     with:
       repository: 'Photon-GitHub/AntiCheatAddition'
       name: 'AntiCheatAddition'
-      java: '21'
+      java: '25'

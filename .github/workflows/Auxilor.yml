@@ -9,6 +9,15 @@ on:
   schedule:
     - cron: '0 */6 * * *'
 jobs:
+  eco:
+    uses: ./.github/workflows/gradle-build.yml
+    with:
+      repository: "Auxilor/eco"
+      target: "eco-plugin/build/libs/eco-*-all.jar"
+      name: "eco"
+      java: 25
+      tasks: ":eco-plugin:shadowJar"
+      readonly: true
   EcoEnchants:
     uses: ./.github/workflows/gradle-build.yml
     with:

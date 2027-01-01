@@ -162,6 +162,8 @@ jobs:
       name: "EcoMinions"
       # Needs the API of other Auxilor plugins, which may not be published yet, so build it first
       commands: |
+        # EcoMinions asks for an eco build older than its code needs. Does nothing once that is corrected
+        sed -i 's/^eco-version=2027.01-dev.6\r\{0,1\}$/eco-version=2027.01-dev.10/' gradle.properties
         git clone --depth 1 https://github.com/Auxilor/EcoShop "$RUNNER_TEMP/EcoShop"
         (cd "$RUNNER_TEMP/EcoShop" && bash ./gradlew publishReleasePublicationToMavenLocal)
         git clone --depth 1 https://github.com/Auxilor/EcoItems "$RUNNER_TEMP/EcoItems"

@@ -15,7 +15,7 @@ jobs:
       repository: 'Auxilor/EcoEnchants'
       target: 'bin/*'
       name: 'EcoEnchants'
-      java: '21'
+      java: '25'
       cache: 'ecoenchants'
       readonly: true
   EcoJobs:
@@ -24,7 +24,7 @@ jobs:
       repository: "Auxilor/EcoJobs"
       target: "bin/*"
       name: "EcoJobs"
-      java: 21
+      java: 25
       readonly: true
   EcoPets:
     uses: ./.github/workflows/gradle-build.yml
@@ -32,7 +32,7 @@ jobs:
       repository: "Auxilor/EcoPets"
       target: "bin/*"
       name: "EcoPets"
-      java: 21
+      java: 25
       readonly: true
   EcoCrates:
     uses: ./.github/workflows/gradle-build.yml
@@ -40,7 +40,7 @@ jobs:
       repository: "Auxilor/EcoCrates"
       target: "bin/*"
       name: "EcoCrates"
-      java: 21
+      java: 25
       readonly: true
   EcoMobs:
     uses: ./.github/workflows/gradle-build.yml
@@ -48,7 +48,7 @@ jobs:
       repository: "Auxilor/EcoMobs"
       target: "bin/*"
       name: "EcoMobs"
-      java: 21
+      java: 25
       readonly: true
   EcoSkills:
     uses: ./.github/workflows/gradle-build.yml
@@ -56,7 +56,7 @@ jobs:
       repository: "Auxilor/EcoSkills"
       target: "bin/*"
       name: "EcoSkills"
-      java: 21
+      java: 25
       readonly: true
   Reforges:
     uses: ./.github/workflows/gradle-build.yml
@@ -64,7 +64,7 @@ jobs:
       repository: "Auxilor/Reforges"
       target: "bin/*"
       name: "Reforges"
-      java: 21
+      java: 25
       readonly: true
   Talismans:
     uses: ./.github/workflows/gradle-build.yml
@@ -72,7 +72,7 @@ jobs:
       repository: "Auxilor/Talismans"
       target: "bin/*"
       name: "Talismans"
-      java: 21
+      java: 25
       readonly: true
   EcoArmor:
     uses: ./.github/workflows/gradle-build.yml
@@ -80,7 +80,7 @@ jobs:
       repository: "Auxilor/EcoArmor"
       target: "bin/*"
       name: "EcoArmor"
-      java: 21
+      java: 25
       readonly: true
   EcoItems:
     uses: ./.github/workflows/gradle-build.yml
@@ -88,7 +88,7 @@ jobs:
       repository: "Auxilor/EcoItems"
       target: "bin/*"
       name: "EcoItems"
-      java: 21
+      java: 25
       readonly: true
   StatTrackers:
     uses: ./.github/workflows/gradle-build.yml
@@ -96,7 +96,7 @@ jobs:
       repository: "Auxilor/StatTrackers"
       target: "bin/*"
       name: "StatTrackers"
-      java: 21
+      java: 25
       readonly: true
   Boosters:
     uses: ./.github/workflows/gradle-build.yml
@@ -104,7 +104,7 @@ jobs:
       repository: "Auxilor/Boosters"
       target: "bin/*"
       name: "Boosters"
-      java: 21
+      java: 25
       readonly: true
   Actions:
     uses: ./.github/workflows/gradle-build.yml
@@ -112,7 +112,7 @@ jobs:
       repository: "Auxilor/Actions"
       target: "bin/*"
       name: "Actions"
-      java: 21
+      java: 25
       readonly: true
   EcoQuests:
     uses: ./.github/workflows/gradle-build.yml
@@ -120,7 +120,7 @@ jobs:
       repository: "Auxilor/EcoQuests"
       target: "bin/*"
       name: "EcoQuests"
-      java: 21
+      java: 25
       readonly: true
   EcoScrolls:
     uses: ./.github/workflows/gradle-build.yml
@@ -128,7 +128,7 @@ jobs:
       repository: "Auxilor/EcoScrolls"
       target: "bin/*"
       name: "EcoScrolls"
-      java: 21
+      java: 25
       readonly: true
   EcoShop:
     uses: ./.github/workflows/gradle-build.yml
@@ -136,7 +136,7 @@ jobs:
       repository: "Auxilor/EcoShop"
       target: "bin/*"
       name: "EcoShop"
-      java: 21
+      java: 25
       readonly: true
   EcoBits:
     uses: ./.github/workflows/gradle-build.yml
@@ -144,7 +144,7 @@ jobs:
       repository: "Auxilor/EcoBits"
       target: "bin/*"
       name: "EcoBits"
-      java: 21
+      java: 25
       readonly: true
   EcoMenus:
     uses: ./.github/workflows/gradle-build.yml
@@ -152,7 +152,7 @@ jobs:
       repository: "Auxilor/EcoMenus"
       target: "bin/*"
       name: "EcoMenus"
-      java: 21
+      java: 25
       readonly: true
   EcoMinions:
     uses: ./.github/workflows/gradle-build.yml
@@ -160,7 +160,7 @@ jobs:
       repository: "Auxilor/EcoMinions"
       target: "bin/*"
       name: "EcoMinions"
-      java: 21
+      java: 25
       readonly: true
   EcoBattlepass:
     uses: ./.github/workflows/gradle-build.yml
@@ -168,7 +168,7 @@ jobs:
       repository: "Auxilor/EcoBattlepass"
       target: "bin/*"
       name: "EcoBattlepass"
-      java: 21
+      java: 25
       readonly: true
   EcoCrafting:
     uses: ./.github/workflows/gradle-build.yml
@@ -176,7 +176,7 @@ jobs:
       repository: "Auxilor/EcoCrafting"
       target: "bin/*"
       name: "EcoCrafting"
-      java: 21
+      java: 25
       readonly: true
   EcoCollections:
     uses: ./.github/workflows/gradle-build.yml
@@ -184,5 +184,5 @@ jobs:
       repository: "Auxilor/EcoCollections"
       target: "bin/*"
       name: "EcoCollections"
-      java: 21
+      java: 25
       readonly: true

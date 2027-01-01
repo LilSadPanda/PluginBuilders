@@ -50,7 +50,9 @@ Below are examples of plugins currently built by this repository.
   Any redistribution of these binaries or source code must comply with the GPL-3.0 license, including providing access to the full source code and license text.  
 
 > ⚠️ **Auxilor plugins from 2027.01 onwards** need [eco](https://github.com/Auxilor/eco) 2027.01 or newer. Update eco and all Auxilor plugins together, because old and new versions do not work with each other.  
-> They also bundle eco modules, which are licensed under the [Business Source License 1.1](https://github.com/Auxilor/eco/blob/master/LICENSE.md): free for production use, but not to offer as a competing product or library.
+> They also bundle eco modules, which are licensed under the [Business Source License 1.1](https://github.com/Auxilor/eco/blob/master/LICENSE.md): free for production use, but not to offer as a competing product or library.  
+> The Auxilor workflow also builds eco itself from its latest source, as a development build until 2027.01 is released.  
+> While EcoHub's list of verified modules is empty, eco refuses to load those modules and most of the plugins fail. To allow them, set `require-verified-shas: false` and `allow-custom-modules: true` under `modules:` in `plugins/eco/config.yml`. This turns off eco's safety check, so only use jars you trust, and undo it once the list is filled.
 
 ### 📦 ExtraStorage  
 - **Repository:** [HSGamer/ExtraStorage](https://github.com/HSGamer/ExtraStorage)  
@@ -206,6 +208,7 @@ When build artifacts are made publicly available:
 | EcoItems | GPL-3.0 | [Auxilor/EcoItems](https://github.com/Auxilor/EcoItems) |
 | StatTrackers | GPL-3.0 | [Auxilor/StatTrackers](https://github.com/Auxilor/StatTrackers) |
 | Boosters | GPL-3.0 | [Auxilor/Boosters](https://github.com/Auxilor/Boosters) |
+| eco | BSL 1.1 | [Auxilor/eco](https://github.com/Auxilor/eco) |
 | Actions | GPL-3.0 | [Auxilor/Actions](https://github.com/Auxilor/Actions) |
 | EcoQuests | GPL-3.0 | [Auxilor/EcoQuests](https://github.com/Auxilor/EcoQuests) |
 | EcoScrolls | GPL-3.0 | [Auxilor/EcoScrolls](https://github.com/Auxilor/EcoScrolls) |

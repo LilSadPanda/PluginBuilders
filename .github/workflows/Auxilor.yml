@@ -160,6 +160,12 @@ jobs:
       repository: "Auxilor/EcoMinions"
       target: "build/libs/*-all.jar"
       name: "EcoMinions"
+      # Needs the API of other Auxilor plugins, which may not be published yet, so build it first
+      commands: |
+        git clone --depth 1 https://github.com/Auxilor/EcoShop "$RUNNER_TEMP/EcoShop"
+        (cd "$RUNNER_TEMP/EcoShop" && bash ./gradlew publishReleasePublicationToMavenLocal)
+        git clone --depth 1 https://github.com/Auxilor/EcoItems "$RUNNER_TEMP/EcoItems"
+        (cd "$RUNNER_TEMP/EcoItems" && bash ./gradlew publishReleasePublicationToMavenLocal)
       java: 25
       readonly: true
   EcoBattlepass:
@@ -176,6 +182,10 @@ jobs:
       repository: "Auxilor/EcoCrafting"
       target: "build/libs/*-all.jar"
       name: "EcoCrafting"
+      # Needs the API of other Auxilor plugins, which may not be published yet, so build it first
+      commands: |
+        git clone --depth 1 https://github.com/Auxilor/EcoShop "$RUNNER_TEMP/EcoShop"
+        (cd "$RUNNER_TEMP/EcoShop" && bash ./gradlew publishReleasePublicationToMavenLocal)
       java: 25
       readonly: true
   EcoCollections:

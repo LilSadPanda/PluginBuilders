@@ -47,7 +47,10 @@ Below are examples of plugins currently built by this repository.
 - **License:** [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)  
 - **Notes:**  
   Builds of this plugin are licensed under GPL-3.0.  
-  Any redistribution of these binaries or source code must comply with the GPL-3.0 license, including providing access to the full source code and license text.
+  Any redistribution of these binaries or source code must comply with the GPL-3.0 license, including providing access to the full source code and license text.  
+
+> ⚠️ **Auxilor plugins from 2027.01 onwards** need [eco](https://github.com/Auxilor/eco) 2027.01 or newer. Update eco and all Auxilor plugins together, because old and new versions do not work with each other.  
+> They also bundle eco modules, which are licensed under the [Business Source License 1.1](https://github.com/Auxilor/eco/blob/master/LICENSE.md): free for production use, but not to offer as a competing product or library.
 
 ### 📦 ExtraStorage  
 - **Repository:** [HSGamer/ExtraStorage](https://github.com/HSGamer/ExtraStorage)  
